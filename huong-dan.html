@@ -201,6 +201,7 @@ details .ans b{color:var(--ink)}
     <a href="#giaodien">Từng nút</a>
     <a href="#proxy">Thêm proxy</a>
     <a href="#tien-ich">Cài tiện ích</a>
+    <a href="#mcp">🤖 Điều khiển bằng AI</a>
     <a href="#tukiem">Tự kiểm</a>
     <a href="#giahan">Gia hạn</a>
     <a href="#gia">Bảng giá</a>
@@ -216,8 +217,8 @@ details .ans b{color:var(--ink)}
     <h1>Mỗi profile là <span class="tag">một máy tính riêng</span></h1>
     <p class="lead">RVM Login là phần mềm quản lý nhiều kênh YouTube an toàn trên một máy. Mỗi profile có vân tay thiết bị riêng (anti-detect), proxy riêng + kill-switch và dữ liệu mã hoá — để một kênh bay màu <b>không</b> kéo cả chùm die theo.</p>
     <div class="cta">
-      <a class="btn primary" data-download href="./" target="_blank" rel="noopener"><span>⬇ Tải cho Windows v<span data-version>1.3.3</span></span></a>
-      <a class="btn primary" data-mac-arm href="huong-dan-mac.html#tai"><span>🍎 Tải cho Mac v<span data-mac-version>1.4.1</span> (chip Apple M1+)</span></a>
+      <a class="btn primary" data-download href="./" target="_blank" rel="noopener"><span>⬇ Tải cho Windows v<span data-version>1.4.2</span></span></a>
+      <a class="btn primary" data-mac-arm href="huong-dan-mac.html#tai"><span>🍎 Tải cho Mac v<span data-mac-version>1.4.2</span> (chip Apple M1+)</span></a>
       <a class="btn ghost" href="#caidat">Xem cách cài đặt</a>
       <a class="btn ghost" href="huong-dan-mac.html#video">▶ Video hướng dẫn cài trên Mac</a>
     </div>
@@ -253,6 +254,7 @@ details .ans b{color:var(--ink)}
       <div class="card"><h3><span class="ic">☑️</span>Chọn &amp; thao tác hàng loạt</h3><p>Tích nhiều kênh một lúc rồi Khởi động / Dừng / đánh dấu kiểm tra cả loạt — quản vài chục kênh trong vài giây.</p></div>
       <div class="card"><h3><span class="ic">☁️</span>Đồng bộ nhóm nhiều máy</h3><p>Hệ thống <b>Quản trị → Leader → Nhân viên</b>, nhiều nhóm kênh, mỗi nhóm một mật khẩu. Mở kênh ở máy nào cũng vào thẳng, không phải đăng nhập lại.</p></div>
       <div class="card"><h3><span class="ic">🔌</span>Local API</h3><p>Điều khiển RVM bằng tool tự động (Python, Node, n8n, Puppeteer/Selenium). Mặc định tắt, có token bảo vệ.</p></div>
+      <div class="card"><h3><span class="ic">🤖</span>Điều khiển bằng AI (MCP)</h3><p>Ra lệnh bằng lời trong Claude, Cursor, VS Code: “tạo 10 kênh tag shorts”, “kênh nào mất đăng nhập?”. Một nút để kết nối. <a href="#mcp">Xem cách dùng</a>.</p></div>
       <div class="card"><h3><span class="ic">🔐</span>Dữ liệu mã hoá</h3><p>Cookie, đăng nhập, lịch sử của từng profile nằm riêng và được mã hoá — không rò rỉ chéo.</p></div>
       <div class="card"><h3><span class="ic">✅</span>Tự kiểm 1 chạm</h3><p>Bấm một nút để kiểm tra vân tay có khớp và IP có đúng proxy không, trước khi chạy kênh.</p></div>
       <div class="card"><h3><span class="ic">👥</span>Quản lý team dễ</h3><p>Giao profile cho nhân viên mà không lộ mật khẩu cá nhân; phân quyền, bàn giao, thu hồi gọn gàng.</p></div>
@@ -297,7 +299,7 @@ details .ans b{color:var(--ink)}
       <div class="r"><span class="chip c-nav">🌱 Nuôi kênh</span><div class="t"><span>Chọn kênh, giờ chạy, số phút mỗi kênh, ngày trong tuần → <b>Lưu lịch</b>. Đến giờ, RVM mở lần lượt từng kênh vào YouTube rồi tự đóng (không điều khiển chuột). Máy phải đang mở RVM lúc đến giờ. Bấm <b>Chạy ngay</b> để thử.</span></div></div>
       <div class="r"><span class="chip c-nav">🔐 Tài khoản &amp; bảo mật</span><div class="t"><span>Xem gói đang dùng, số máy đã dùng. <b>Gỡ máy này khỏi tài khoản</b> khi đổi máy. Đặt <b>mã PIN</b> (hỏi trước khi xem mật khẩu Gmail, xuất cookie, sao lưu, loại người). Bật / tắt tự gửi báo lỗi, nhận bản thử nghiệm, chỉnh thời gian nghỉ khi khởi động hàng loạt.</span></div></div>
       <div class="r"><span class="chip c-nav">☁️ Đồng bộ nhóm</span><div class="t"><span>Cho nhiều máy dùng chung kênh và phiên đăng nhập, chia theo <b>nhóm</b>. Máy chủ công ty bấm <b>Tạo hệ thống</b> (thành <b>Quản trị</b>), tạo mã mời gửi Leader / Nhân viên; người nhận bấm <b>Tôi có mã mời</b>. Quản trị tạo nhóm và giao cho Leader; Leader giao nhóm cho nhân viên của mình. Thêm kênh vào nhóm: tích chọn kênh → <b>Chuyển nhóm…</b>. Nhân viên chỉ thấy kênh nhóm được giao, chỉ Khởi động / Dừng, không thấy mật khẩu Gmail/2FA. Mỗi kênh chỉ mở trên một máy tại một thời điểm: bấm <b>Dừng</b> ở máy này thì máy khác mới mở được. Tab <b>Hoạt động</b> (Quản trị / Leader): máy online, kênh đang mở (có nút <b>Đóng từ xa</b>), sự cố nhân viên báo, xuất báo cáo giờ làm; bật <b>xem trên điện thoại</b>. Tab <b>Thành viên</b>: đặt <b>giờ làm việc</b> cho nhân viên, xem / gỡ từng máy của mỗi người.</span></div></div>
-      <div class="r"><span class="chip c-nav">🔌 Local API</span><div class="t"><span>Bật để tool tự động (Python, Node, n8n…) điều khiển RVM qua địa chỉ <code>http://127.0.0.1:19995/api/v1</code>. Mỗi lệnh phải kèm token. Danh sách lệnh nằm ngay trong cửa sổ Local API.</span></div></div>
+      <div class="r"><span class="chip c-nav">🔌 Local API &amp; AI</span><div class="t"><span>Bật để tool tự động (Python, Node, n8n…) điều khiển RVM qua địa chỉ <code>http://127.0.0.1:19995/api/v1</code>. Mỗi lệnh phải kèm token. Danh sách lệnh nằm ngay trong cửa sổ này. Từ bản 1.4.2 có thêm nút <b>Kết nối Claude Desktop / Cursor</b> để <a href="#mcp">ra lệnh cho RVM bằng AI</a>.</span></div></div>
       <div class="r"><span class="chip c-nav">🛒 Mua proxy</span><div class="t"><span>Mở trang mua proxy để lấy IP cho kênh.</span></div></div>
       <div class="r"><span class="chip c-nav">💳 Gia hạn gói</span><div class="t"><span>Mở trang thanh toán để gia hạn khi gói sắp hết hạn.</span></div></div>
       <div class="r"><span class="chip c-nav">⤓ Sao lưu</span><div class="t"><span>Xuất bản sao dữ liệu (có mật khẩu) để phục hồi ở máy khác.</span></div></div>
@@ -385,6 +387,39 @@ details .ans b{color:var(--ink)}
       <li><span class="tick">✓</span><span><b>Mỗi kênh cài riêng:</b> tiện ích chỉ nằm trong profile bạn cài. Kênh khác muốn dùng thì cài lại cho kênh đó.</span></li>
     </ul>
     <div class="note" style="margin-top:16px">Chỉ cài tiện ích <b>thật sự cần</b>. Mỗi tiện ích là thêm một dấu vết của trình duyệt; kênh “nuôi” càng sạch càng tốt.</div>
+  </section>
+
+  <section class="block" id="mcp">
+    <div class="eyebrow">Mới ở bản 1.4.2</div>
+    <h2>Điều khiển RVM Login bằng AI (MCP)</h2>
+    <p class="lead">Nối RVM Login với <b>Claude Desktop</b>, <b>Claude Code</b>, <b>Cursor</b> hoặc <b>VS Code</b> để ra lệnh bằng lời nói thường — không cần viết mã. AI gọi thẳng chức năng của RVM Login trên máy bạn qua chuẩn <b>MCP</b> (Model Context Protocol — chuẩn để trợ lý AI dùng phần mềm khác).</p>
+
+    <h3 style="font-size:16px;margin:18px 0 10px;color:var(--muted)">VÍ DỤ CÂU LỆNH</h3>
+    <ul class="check">
+      <li><span class="tick">✓</span><span>“Tạo 10 kênh tên Shorts 01 → Shorts 10, tag shorts, dùng lần lượt các proxy này: …”</span></li>
+      <li><span class="tick">✓</span><span>“Kênh nào đang mất đăng nhập Google?”</span></li>
+      <li><span class="tick">✓</span><span>“Mở các kênh tag <i>dai</i> vào YouTube Studio.” · “Đóng hết kênh đang mở.”</span></li>
+      <li><span class="tick">✓</span><span>“Đổi proxy của kênh Shorts 03 thành …” · “Thêm ghi chú ‘cần đổi avatar’ cho kênh X.”</span></li>
+    </ul>
+
+    <h3 style="font-size:16px;margin:22px 0 10px;color:var(--muted)">KẾT NỐI CLAUDE DESKTOP (3 BƯỚC)</h3>
+    <ol class="steps">
+      <li><b>Mở RVM Login → mục 🔌 Local API &amp; AI</b><span class="d">Ở thanh menu bên trái.</span></li>
+      <li><b>Bấm “Kết nối Claude Desktop”</b><span class="d">RVM tự bật Local API, tạo token và ghi cấu hình cho Claude (file cũ được giữ bản sao <code>.rvm-bak</code>). Dùng Cursor thì bấm “Kết nối Cursor”.</span></li>
+      <li><b>Thoát hẳn Claude rồi mở lại</b><span class="d">Thoát cả biểu tượng dưới khay hệ thống (Windows) / thanh menu (Mac). Mở lại, gõ thử: <i>“Liệt kê các kênh trong RVM Login”</i>.</span></li>
+    </ol>
+    <div class="note" style="margin-top:14px"><b>Claude Code, VS Code, ứng dụng khác:</b> trong cửa sổ Local API &amp; AI mở mục <b>“Claude Code · VS Code · ứng dụng khác”</b> — có sẵn lệnh và cấu hình để sao chép (địa chỉ <code>http://127.0.0.1:19995/mcp</code> + token).</div>
+
+    <h3 style="font-size:16px;margin:22px 0 10px;color:var(--muted)">AN TOÀN</h3>
+    <ul class="check">
+      <li><span class="tick">✓</span><span><b>Chỉ chạy trên máy bạn</b> (127.0.0.1) và phải có token — máy khác hay trang web lạ không gọi được.</span></li>
+      <li><span class="tick">✓</span><span><b>Mặc định AI chỉ quản lý kênh:</b> xem, tạo, sửa, mở, đóng, xoá. Mở kênh theo cách thường — không mở cổng điều khiển trình duyệt.</span></li>
+      <li><span class="tick">✓</span><span><b>Xoá kênh phải gõ đúng tên kênh</b>, kênh xoá vào Thùng rác (khôi phục được trong 30 ngày).</span></li>
+      <li><span class="tick">✓</span><span><b>AI không bao giờ thấy</b> mật khẩu Gmail, mã 2FA hay mật khẩu proxy.</span></li>
+      <li><span class="tick">✓</span><span>Mọi lệnh của AI đều ghi vào <b>📝 Nhật ký</b> và đi qua phân quyền của tài khoản đang mở app (nhân viên chỉ làm được việc nhân viên được phép).</span></li>
+    </ul>
+    <div class="note" style="margin-top:14px">⚙️ <b>Nâng cao — “Cho AI thao tác trong trang web”</b> (mặc định tắt): bật thì AI đọc trang, bấm, gõ, chụp màn hình trong cửa sổ kênh. Kênh khi đó mở kèm <b>cổng điều khiển (CDP)</b>, Google có thể nhận ra trình duyệt bị điều khiển. <b>Không dùng để đăng nhập Google hay tạo lượt xem / thích / đăng ký giả</b> — vi phạm điều khoản YouTube và dễ làm kênh bị khoá.</div>
+    <div class="note" style="margin-top:14px">💡 Luôn để <b>RVM Login mở và đã đăng nhập</b> khi dùng AI. Bấm “Đổi” token thì cấu hình Claude Desktop / Cursor tự cập nhật — chỉ cần mở lại ứng dụng AI. ChatGPT bản máy tính hiện chưa nối được với phần mềm chạy trên máy (cần địa chỉ công khai), nên chưa hỗ trợ.</div>
   </section>
 
   <section class="block" id="tukiem">
