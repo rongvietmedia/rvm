@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Checklist 21 điểm chống die chùm kênh YouTube — RVM Login</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+@page{size:A4;margin:12mm 13mm}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,Segoe UI,sans-serif;color:#17191e;background:#f6f5f3;font-size:13.2px;line-height:1.45}
+.page{max-width:780px;margin:0 auto;background:#fff;padding:26px 30px}
+header{display:flex;align-items:center;gap:12px;border-bottom:3px solid #e23b3b;padding-bottom:12px;margin-bottom:12px}
+.mark{width:40px;height:40px;border-radius:9px;background:#e23b3b;color:#fff;display:grid;place-items:center;font:800 15px Archivo,sans-serif}
+h1{font:800 23px/1.15 Archivo,sans-serif;margin:0}
+.sub{color:#5d6470;margin:2px 0 0}
+.how{background:#faf8f5;border:1px solid #e7e2db;border-radius:9px;padding:8px 12px;margin:10px 0 12px}
+h2{font:800 15.5px Archivo,sans-serif;margin:14px 0 6px;color:#e23b3b;break-after:avoid}
+ol{list-style:none;padding:0;margin:0;counter-reset:n var(--start,0)}
+li{counter-increment:n;display:grid;grid-template-columns:22px 26px 1fr;gap:6px;padding:6px 0;border-bottom:1px dashed #e7e2db;break-inside:avoid}
+li::before{content:"";width:15px;height:15px;border:2px solid #17191e;border-radius:3px;margin-top:2px}
+li::after{content:counter(n);order:-1;display:none}
+.n{font-weight:800;color:#e23b3b}
+li b{display:block}
+li span.w{color:#5d6470}
+.score{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;break-inside:avoid}
+.score div{flex:1 1 200px;border:1px solid #e7e2db;border-radius:9px;padding:8px 10px}
+.foot{margin-top:14px;padding-top:10px;border-top:1px solid #e7e2db;color:#5d6470;font-size:11.5px;break-inside:avoid}
+.foot b{color:#17191e}
+.bar{max-width:780px;margin:12px auto;display:flex;gap:10px;justify-content:center}
+.bar a,.bar button{font:700 14px Inter,sans-serif;padding:10px 16px;border-radius:9px;border:0;background:#e23b3b;color:#fff;text-decoration:none;cursor:pointer}
+.bar a.g{background:#fff;color:#17191e;border:1px solid #e7e2db}
+@media print{body{background:#fff}.page{padding:0}.bar{display:none}}
+</style>
+</head>
+<body>
+<div class="bar"><button onclick="print()">In / Lưu PDF</button><a class="g" href="checklist-21-diem.pdf">Tải bản PDF</a><a class="g" href="../blog/">Đọc blog RVM</a></div>
+<div class="page">
+<header><div class="mark">RVM</div><div><h1>Checklist 21 điểm chống die chùm kênh YouTube</h1><p class="sub">Tự soát hệ kênh của bạn trong 10 phút · RVM Login · bản 12/2026</p></div></header>
+<div class="how"><b>Cách dùng:</b> đánh dấu ô của từng điểm bạn <b>đã làm đúng</b>. Điểm nào chưa đánh dấu là một "sợi dây" có thể nối các kênh của bạn với nhau. Sửa từ trên xuống: nhóm A và B quan trọng nhất.</div>
+
+<h2>A. Thiết bị &amp; trình duyệt</h2>
+<ol>
+<li><span class="n">1</span><span><b>Mỗi kênh có hồ sơ trình duyệt riêng.</b><span class="w">Không có hai Gmail nào đăng nhập chung một hồ sơ/một trình duyệt.</span></span></li>
+<li><span class="n">2</span><span><b>Mỗi hồ sơ có vân tay thiết bị riêng.</b><span class="w">Hồ sơ Chrome thường chỉ tách cookie; màn hình, phông, card đồ hoạ vẫn giống nhau.</span></span></li>
+<li><span class="n">3</span><span><b>Múi giờ và ngôn ngữ của hồ sơ khớp với vị trí của proxy.</b><span class="w">IP ở Mỹ mà giờ máy là giờ Việt Nam là một điểm bất thường.</span></span></li>
+<li><span class="n">4</span><span><b>Không cài tiện ích lạ, không đăng nhập Chrome Sync chung trong các hồ sơ kênh.</b><span class="w">Đồng bộ trình duyệt có thể nối các hồ sơ lại với nhau.</span></span></li>
+<li><span class="n">5</span><span><b>Đã kiểm tra WebRTC không làm lộ IP thật.</b><span class="w">Mở trang kiểm tra IP/WebRTC trong từng hồ sơ: chỉ được thấy IP của proxy.</span></span></li>
+</ol>
+
+<h2>B. Mạng &amp; proxy</h2>
+<ol>
+<li><span class="n">6</span><span><b>Mỗi kênh một proxy cố định, không dùng chung.</b><span class="w">Mười kênh một proxy là mười kênh cùng một "địa chỉ nhà".</span></span></li>
+<li><span class="n">7</span><span><b>Kênh cần ổn định không dùng proxy xoay IP liên tục.</b><span class="w">IP đổi mỗi vài phút trông giống bị chiếm tài khoản hơn là an toàn.</span></span></li>
+<li><span class="n">8</span><span><b>Proxy rớt thì hồ sơ ngắt mạng</b> (kill-switch), không tự chạy bằng mạng thật.</span></li>
+<li><span class="n">9</span><span><b>Có ghi lại proxy nào gắn kênh nào,</b> ngày mua, ngày hết hạn.</span></li>
+<li><span class="n">10</span><span><b>Gia hạn proxy trước khi hết hạn,</b> giữ nguyên IP cho kênh thay vì đổi IP mới.</span></li>
+</ol>
+
+<h2>C. Đăng nhập &amp; bảo mật tài khoản</h2>
+<ol>
+<li><span class="n">11</span><span><b>Mỗi kênh chỉ đăng nhập một lần, trên đúng hồ sơ của nó.</b><span class="w">Không đăng nhập lại ở máy khác "cho nhanh".</span></span></li>
+<li><span class="n">12</span><span><b>Đã bật xác minh 2 bước và cất mã dự phòng</b> ở nơi an toàn (không lưu trong ảnh chụp điện thoại).</span></li>
+<li><span class="n">13</span><span><b>Email và SĐT khôi phục không dùng chung cho cả chục kênh.</b></span></li>
+<li><span class="n">14</span><span><b>Mật khẩu Gmail không đi qua Zalo/Messenger</b> cho nhân viên.</span></li>
+</ol>
+
+<h2>D. Cách làm việc hằng ngày</h2>
+<ol>
+<li><span class="n">15</span><span><b>Mỗi lúc chỉ một máy mở một kênh.</b><span class="w">Hai máy mở cùng kênh cùng lúc = hai thiết bị song song.</span></span></li>
+<li><span class="n">16</span><span><b>Không mở chéo:</b> làm xong kênh nào đóng hồ sơ đó, không dán link/tải file qua lại giữa các kênh bằng cùng một tài khoản Drive.</span></li>
+<li><span class="n">17</span><span><b>Có bảng quản lý kênh</b> (tên, email, proxy, người phụ trách, tình trạng) và tên hồ sơ dễ nhận để không đăng nhầm kênh.</span></li>
+<li><span class="n">18</span><span><b>Nội dung mỗi kênh đúng chính sách YouTube:</b> bản quyền, nội dung lặp lại, nhãn AI. Thiết bị sạch không cứu được nội dung vi phạm.</span></li>
+</ol>
+
+<h2>E. Làm theo đội</h2>
+<ol>
+<li><span class="n">19</span><span><b>Giao kênh bằng quyền, không bằng mật khẩu</b> (quyền YouTube Studio, hoặc chia sẻ hồ sơ đã đăng nhập).</span></li>
+<li><span class="n">20</span><span><b>Biết ai đang giữ kênh nào, ai làm gì</b> (nhật ký, phân quyền theo người).</span></li>
+<li><span class="n">21</span><span><b>Có quy trình khi nhân viên nghỉ:</b> thu hồi quyền ngay trong ngày, đổi mật khẩu nếu họ từng biết.</span></li>
+</ol>
+
+<div class="score">
+<div><b>18–21 điểm:</b> hệ kênh khá gọn. Giữ nhịp kiểm tra mỗi tuần.</div>
+<div><b>12–17 điểm:</b> còn vài sợi dây nối kênh. Ưu tiên sửa nhóm A và B.</div>
+<div><b>Dưới 12:</b> các kênh đang chung nhiều dấu vết. Nên tách lại từng kênh sớm.</div>
+</div>
+
+<div class="foot"><b>Muốn làm nhanh các điểm 1, 2, 5–8, 11, 15, 17, 19–21 mà không tự ráp nhiều công cụ?</b> RVM Login tách mỗi kênh thành một máy tính riêng (vân tay + proxy cố định + kill-switch), giao kênh cho máy khác bằng mã mời mà không lộ mật khẩu. Dùng thử 7 ngày miễn phí tại <b>rvmlogin.io.vn</b> · Zalo 0918 637 699.<br>Checklist này là hướng dẫn kỹ thuật chung, không phải cam kết kênh không bị nền tảng xử lý. YouTube là thương hiệu của Google LLC; RVM không liên kết với Google.</div>
+</div>
+</body>
+</html>
