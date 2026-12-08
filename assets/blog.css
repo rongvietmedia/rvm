@@ -1,0 +1,42 @@
+/* blog.css — dùng KÈM doc.css cho blog + trang quà tặng (07/12/2026). */
+.post{padding-top:26px;padding-bottom:40px}
+.post .meta{color:var(--muted);font-size:14px;margin:0 0 18px}
+.post h2{scroll-margin-top:70px}
+.post p,.post li{font-size:17px}
+.post figure{margin:18px 0}
+.post figcaption{color:var(--muted);font-size:13.5px;margin-top:6px}
+.answer{background:var(--surface);border:1px solid var(--border);border-left:4px solid var(--accent);border-radius:10px;padding:14px 16px;margin:18px 0}
+.answer p{margin:0}
+.toc{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:12px 16px;margin:18px 0;font-size:15px}
+.toc b{display:block;margin-bottom:4px}
+.toc ol{margin:0;padding-left:20px}
+.steps{counter-reset:s;list-style:none;padding:0}
+.steps li{counter-increment:s;position:relative;padding:10px 12px 10px 48px;margin:8px 0;background:var(--surface);border:1px solid var(--border);border-radius:10px}
+.steps li::before{content:counter(s);position:absolute;left:12px;top:10px;width:26px;height:26px;border-radius:50%;background:var(--accent);color:#fff;font-weight:700;display:grid;place-items:center;font-size:14px}
+.cmp td:first-child{font-weight:600}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}
+.btn{display:inline-block;padding:11px 18px;border-radius:10px;font-weight:700;background:var(--accent);color:#fff!important;text-decoration:none!important}
+.btn.ghost{background:var(--surface);color:var(--ink)!important;border:1px solid var(--border)}
+.faq details{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:10px 14px;margin:8px 0}
+.faq summary{font-weight:600;cursor:pointer}
+.faq details p{margin:8px 0 2px}
+/* Hộp nhận quà */
+.lead-box{background:linear-gradient(135deg,color-mix(in srgb,var(--accent) 10%,var(--surface)),var(--surface));border:1px solid color-mix(in srgb,var(--accent) 35%,var(--border));border-radius:14px;padding:18px;margin:26px 0}
+.lead-box h3{margin:0 0 4px;font-family:var(--font-display);font-size:20px}
+.lead-box p{margin:0 0 12px;color:var(--muted);font-size:15px}
+.lead-form{display:grid;gap:8px}
+.lead-form .row{display:flex;gap:8px;flex-wrap:wrap}
+.lead-form input[type=email],.lead-form input[type=text]{flex:1 1 200px;padding:11px 12px;border-radius:10px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font:inherit}
+.lead-form button{padding:11px 18px;border-radius:10px;border:0;background:var(--accent);color:#fff;font-weight:700;font:inherit;font-weight:700;cursor:pointer}
+.lead-form button[disabled]{opacity:.6;cursor:wait}
+.lead-form label.ok{display:flex;gap:8px;align-items:flex-start;font-size:13.5px;color:var(--muted)}
+.lead-form label.ok input{margin-top:3px}
+.lead-form .hp{position:absolute;left:-9999px}
+.lead-msg{font-size:14.5px;margin:6px 0 0}
+.lead-msg.good{color:var(--good)} .lead-msg.bad{color:var(--bad)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;margin:18px 0}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:16px;color:var(--ink)}
+.card:hover{text-decoration:none;border-color:var(--accent)}
+.card h3{margin:4px 0 6px;font-size:18px;font-family:var(--font-display)}
+.card p{margin:0;color:var(--muted);font-size:14.5px}
+.tag{font-size:12px;color:var(--accent);font-weight:700;text-transform:uppercase;letter-spacing:.4px}
