@@ -36,6 +36,14 @@
   <h2>Nhật ký phiên bản</h2>
 
   <div class="rel">
+    <h3>1.4.3 <span class="d">09/12/2026</span></h3>
+    <ul>
+      <li><b>Sửa lỗi đổi proxy:</b> sau khi đổi proxy trong <b>Sửa kênh</b>, kênh từng mở trước đó có thể vẫn đi qua proxy cũ cho tới khi tắt hẳn RVM Login. Khi đó trang <b>Tự kiểm</b> báo "không lấy được IP" dù nút <b>Kiểm tra proxy</b> báo sống. Nay đổi proxy là RVM tự bỏ kết nối cũ và dùng ngay proxy mới.</li>
+      <li>Trong suốt thời gian lỗi, kill-switch vẫn chặn mạng khi proxy cũ chết — IP thật không bị lộ.</li>
+    </ul>
+  </div>
+
+  <div class="rel">
     <h3>1.4.2 <span class="d">03/12/2026</span></h3>
     <ul>
       <li><b>Điều khiển RVM Login bằng AI (MCP):</b> nối với Claude Desktop, Claude Code, Cursor, VS Code để ra lệnh bằng lời — tạo, sửa, mở, đóng, xoá kênh; lọc kênh theo tag, kênh đang mở, kênh mất đăng nhập Google. Kết nối bằng một nút trong mục <b>🔌 Local API &amp; AI</b>. <a href="huong-dan.html#mcp">Xem hướng dẫn</a>.</li>

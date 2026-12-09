@@ -198,7 +198,7 @@ kbd{font-family:var(--font-mono);font-size:13px;background:var(--mono-bg);border
       <div class="mark"><b>RVM</b><span>LOGIN</span></div>
       <div class="bname">RVM Login cho Mac</div>
     </div>
-    <span class="ver">Mac v<span data-mac-version>1.4.2</span> · Beta</span>
+    <span class="ver">Mac v<span data-mac-version>1.4.3</span> · Beta</span>
     <span class="sp"></span>
     <button class="tbtn" id="theme" aria-label="Đổi giao diện sáng/tối" title="Sáng / Tối">◐</button>
   </div>
@@ -226,7 +226,7 @@ kbd{font-family:var(--font-mono);font-size:13px;background:var(--mono-bg);border
     <div class="eyebrow">Hướng dẫn cài đặt · macOS 12 trở lên · Mac chip Apple</div>
     <h1>Cài <span class="tag">RVM Login</span> trên máy Mac</h1>
     <p class="lead">Làm theo đúng thứ tự dưới đây, khoảng 5 phút là xong. Mọi ảnh trong trang đều <b>chụp thật trên macOS</b>. Bản Mac đủ tính năng như bản Windows: vân tay thiết bị riêng từng kênh, proxy riêng + kill-switch, đồng bộ nhóm, Local API, trợ lý đăng nhập lại, thêm <b>mở khoá bằng Touch ID</b>.</p>
-    <div class="cta"><a class="btn primary" data-mac-arm href="./#mac"><span>⬇ Tải cho Mac v<span data-mac-version>1.4.2</span> (chip Apple M1+)</span></a><a class="btn ghost" href="#video">▶ Xem video hướng dẫn cài trên Mac</a><a class="btn ghost" href="huong-dan.html"><svg viewBox="0 0 24 24" width="1em" height="1em" fill="#00a4ef" style="vertical-align:-.12em;flex:none" aria-hidden="true"><path d="M3 5.4l7.4-1v7.1H3zM11.4 4.3L21 3v8.5h-9.6zM3 12.5h7.4v7.1L3 18.6zM11.4 12.5H21V21l-9.6-1.3z"/></svg> Hướng dẫn bản Windows</a></div>
+    <div class="cta"><a class="btn primary" data-mac-arm href="./#mac"><span>⬇ Tải cho Mac v<span data-mac-version>1.4.3</span> (chip Apple M1+)</span></a><a class="btn ghost" href="#video">▶ Xem video hướng dẫn cài trên Mac</a><a class="btn ghost" href="huong-dan.html"><svg viewBox="0 0 24 24" width="1em" height="1em" fill="#00a4ef" style="vertical-align:-.12em;flex:none" aria-hidden="true"><path d="M3 5.4l7.4-1v7.1H3zM11.4 4.3L21 3v8.5h-9.6zM3 12.5h7.4v7.1L3 18.6zM11.4 12.5H21V21l-9.6-1.3z"/></svg> Hướng dẫn bản Windows</a></div>
     <div class="note warn" style="margin-top:14px">⚠️ <b>Chỉ dành cho Mac chip Apple (M1, M2, M3, M4 trở lên).</b> Máy Mac chip Intel (thường là máy mua trước cuối năm 2020) chưa dùng được bản Mac — xem mục <a href="#intel">Mac chip Intel</a> để dùng RVM qua Windows Boot Camp.</div>
     <div class="vid" id="video">
       <div class="vh">🎬 Video hướng dẫn cài trên Mac <span data-vlen>2 phút 37 giây</span></div>
@@ -251,7 +251,7 @@ kbd{font-family:var(--font-mono);font-size:13px;background:var(--mono-bg);border
   <section class="block" id="tai">
     <div class="eyebrow">Bước 2</div>
     <h2>Tải bộ cài cho Mac</h2>
-    <p class="lead">Vào <a href="./#mac">rvmlogin.io.vn → mục Mac</a> và bấm <b>Tải cho Mac chip Apple</b>. Tệp tải về tên <b>RVM-Mac-<span data-mac-version>1.4.2</span>-arm64.dmg</b> (khoảng 112 MB), nằm trong thư mục <b>Tải về</b> (Downloads).</p>
+    <p class="lead">Vào <a href="./#mac">rvmlogin.io.vn → mục Mac</a> và bấm <b>Tải cho Mac chip Apple</b>. Tệp tải về tên <b>RVM-Mac-<span data-mac-version>1.4.3</span>-arm64.dmg</b> (khoảng 112 MB), nằm trong thư mục <b>Tải về</b> (Downloads).</p>
     <div class="cta"><a class="btn primary" data-mac-arm href="./#mac">⬇ Tải RVM cho Mac chip Apple</a></div>
     <p style="color:var(--muted);font-size:14px;margin-top:10px">Muốn chắc tệp không bị sửa trên đường tải: mã SHA-256 của bộ cài ghi ở trang phát hành; kiểm bằng lệnh <kbd>shasum -a 256 ~/Downloads/RVM-Mac-*.dmg</kbd> trong ứng dụng Terminal.</p>
   </section>
@@ -355,7 +355,7 @@ kbd{font-family:var(--font-mono);font-size:13px;background:var(--mono-bg);border
       <li><b>Chọn tệp ISO và chia dung lượng</b><span class="d">Bấm <b>Chọn…</b> trỏ tới tệp ISO vừa tải. Kéo vạch chia để phần Windows <b>ít nhất 64 GB</b> → bấm <b>Cài đặt</b>, nhập mật khẩu máy. Mac tự chia ổ và khởi động lại.</span></li>
       <li><b>Cài Windows</b><span class="d">Làm theo trình cài Windows: chọn ngôn ngữ → “Tôi không có khoá sản phẩm” (kích hoạt sau) → chọn bản Windows → chọn đúng phân vùng <b>BOOTCAMP</b> (đã được chọn sẵn) → chờ cài xong.</span></li>
       <li><b>Cài trình điều khiển Boot Camp</b><span class="d">Vào Windows lần đầu, trình cài <b>Boot Camp</b> tự hiện → bấm <b>Next / Install</b> để có đủ Wi-Fi, bàn phím, trackpad, âm thanh → khởi động lại.</span></li>
-      <li><b>Cài RVM Login bản Windows</b><span class="d">Trong Windows, vào <a href="./">rvmlogin.io.vn</a> → tải <b>RVM-Setup-<span data-version>1.4.2</span>.exe</b> → cài và đăng nhập bản quyền như máy Windows bình thường (<a href="huong-dan.html#caidat">xem hướng dẫn</a>).</span></li>
+      <li><b>Cài RVM Login bản Windows</b><span class="d">Trong Windows, vào <a href="./">rvmlogin.io.vn</a> → tải <b>RVM-Setup-<span data-version>1.4.3</span>.exe</b> → cài và đăng nhập bản quyền như máy Windows bình thường (<a href="huong-dan.html#caidat">xem hướng dẫn</a>).</span></li>
       <li><b>Chuyển qua lại macOS ↔ Windows</b><span class="d">Khởi động lại máy, <b>giữ phím Option (⌥)</b> ngay khi máy bật → chọn ổ <b>Macintosh HD</b> hoặc <b>Boot Camp</b>.</span></li>
     </ol>
     <p style="color:var(--muted);font-size:14px;margin-top:12px">Hướng dẫn gốc của Apple: <a href="https://support.apple.com/vi-vn/102622" target="_blank" rel="noopener">Cài đặt Windows trên máy Mac bằng Boot Camp</a>. Không muốn khởi động lại mỗi lần? Có thể chạy Windows trong máy ảo (Parallels Desktop, VMware Fusion) ngay trên macOS — tiện hơn nhưng nặng máy hơn.</p>
@@ -385,7 +385,7 @@ kbd{font-family:var(--font-mono);font-size:13px;background:var(--mono-bg);border
       <a href="huong-dan.html">📘 Hướng dẫn đầy đủ</a>
       <a href="https://rvmlogin.io.vn/" target="_blank" rel="noopener">🌐 rvmlogin.io.vn</a>
     </div>
-    <small>RVM Login cho Mac v<span data-mac-version>1.4.2</span> (Beta) · Mac chip Apple · macOS 12 trở lên</small>
+    <small>RVM Login cho Mac v<span data-mac-version>1.4.3</span> (Beta) · Mac chip Apple · macOS 12 trở lên</small>
   </div>
 </footer>
 
