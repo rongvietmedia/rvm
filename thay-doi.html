@@ -36,6 +36,16 @@
   <h2>Nhật ký phiên bản</h2>
 
   <div class="rel">
+    <h3>1.5.0 <span class="d">23/12/2026</span></h3>
+    <ul>
+      <li><b>Nâng lõi ứng dụng lên Electron 45</b> — bản còn được vá bảo mật tới 04/2027 (lõi cũ đã hết hỗ trợ). Giao diện và cách dùng giữ nguyên.</li>
+      <li><b>Sửa lỗi "Không mở được proxy chain cục bộ"</b> khi máy đang bận: RVM nay chờ kết nối proxy nội bộ mở xong mới mở kênh, kết nối hỏng thì tự tạo lại.</li>
+      <li><b>Không còn báo "proxy đã chết" oan khi mạng của máy bị mất</b> (rớt wifi, đứt cáp): RVM nhận ra máy không vào được Internet và báo đúng "Mạng của máy đang mất", không đánh dấu proxy là chết.</li>
+      <li>Bản Mac từ 1.5.0 cần <b>macOS 13 Ventura trở lên</b>. Máy macOS 12 vẫn dùng tiếp bản đang cài.</li>
+    </ul>
+  </div>
+
+  <div class="rel">
     <h3>1.4.3 <span class="d">09/12/2026</span></h3>
     <ul>
       <li><b>Sửa lỗi đổi proxy:</b> sau khi đổi proxy trong <b>Sửa kênh</b>, kênh từng mở trước đó có thể vẫn đi qua proxy cũ cho tới khi tắt hẳn RVM Login. Khi đó trang <b>Tự kiểm</b> báo "không lấy được IP" dù nút <b>Kiểm tra proxy</b> báo sống. Nay đổi proxy là RVM tự bỏ kết nối cũ và dùng ngay proxy mới.</li>
