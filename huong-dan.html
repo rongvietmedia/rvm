@@ -4,7 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="description" content="Hướng dẫn sử dụng phần mềm RVM Login — xem đẹp trên điện thoại và máy tính.">
-<style>html{color-scheme:light dark}:root{padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<style>html{color-scheme:light dark}:root{padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}code{overflow-wrap:anywhere}
+</style>
 <title>Hướng dẫn RVM Login</title>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap">
@@ -185,7 +186,7 @@ details .ans b{color:var(--ink)}
       <div class="mark"><b>RVM</b><span>LOGIN</span></div>
       <div class="bname">RVM Login</div>
     </div>
-    <span class="ver">v<span data-version>1.1.31</span></span>
+    <span class="ver">v<span data-version>1.5.0</span></span>
     <span class="sp"></span>
     <button class="tbtn" id="theme" aria-label="Đổi giao diện sáng/tối" title="Sáng / Tối">◐</button>
   </div>
@@ -213,7 +214,7 @@ details .ans b{color:var(--ink)}
 <div class="wrap">
 
   <section class="hero" id="gioithieu">
-    <div class="eyebrow">Hướng dẫn sử dụng · phiên bản <span data-version>1.1.31</span></div>
+    <div class="eyebrow">Hướng dẫn sử dụng · phiên bản <span data-version>1.5.0</span></div>
     <h1>Mỗi profile là <span class="tag">một máy tính riêng</span></h1>
     <p class="lead">RVM Login là phần mềm quản lý nhiều kênh YouTube an toàn trên một máy. Mỗi profile có vân tay thiết bị riêng (anti-detect), proxy riêng + kill-switch và dữ liệu mã hoá — để một kênh bay màu <b>không</b> kéo cả chùm die theo.</p>
     <div class="cta">
@@ -223,17 +224,19 @@ details .ans b{color:var(--ink)}
       <a class="btn ghost" href="huong-dan-mac.html#video">▶ Video hướng dẫn cài trên Mac</a>
     </div>
     <div class="vid" id="video">
-      <div class="vh">🎬 Xem video hướng dẫn (Windows) <span>8 phút</span> <a href="huong-dan-mac.html#video" style="margin-left:auto;font-size:.9em">🍎 Video cài trên Mac →</a></div>
-      <div class="vbox"><video id="rvmVideo" controls preload="metadata" playsinline poster="assets/rvm-video-poster.jpg"><source src="assets/rvm-huong-dan.mp4" type="video/mp4">Trình duyệt của bạn không phát được video.</video></div>
+      <div class="vh">🎬 Xem video hướng dẫn (Windows) <span>9,5 phút · bản 1.5.0</span> <a href="huong-dan-mac.html#video" style="margin-left:auto;font-size:.9em">🍎 Video cài trên Mac →</a></div>
+      <div class="vbox"><video id="rvmVideo" controls preload="metadata" playsinline poster="assets/rvm-video-poster.jpg?v=150"><source src="assets/rvm-huong-dan.mp4?v=150" type="video/mp4">Trình duyệt của bạn không phát được video.</video></div>
       <div class="vchap" id="vchap">
         <button type="button" data-t="0"><b>0:00</b>Vì sao kênh die chùm</button>
-        <button type="button" data-t="54"><b>0:54</b>Cài đặt trong 2 phút</button>
-        <button type="button" data-t="87"><b>1:27</b>Làm kênh một mình — mỗi kênh một máy riêng</button>
-        <button type="button" data-t="223"><b>3:43</b>Cả trăm kênh — biết ngay kênh nào bay màu</button>
-        <button type="button" data-t="309"><b>5:09</b>Đội nhóm — giao kênh không lộ mật khẩu</button>
-        <button type="button" data-t="381"><b>6:21</b>Doanh nghiệp YouTube — tiết kiệm hàng giờ</button>
-        <button type="button" data-t="427"><b>7:07</b>Giá &amp; dùng thử</button>
+        <button type="button" data-t="55"><b>0:55</b>Cài đặt trong 2 phút</button>
+        <button type="button" data-t="103"><b>1:43</b>Làm kênh một mình — mỗi kênh một máy riêng</button>
+        <button type="button" data-t="247"><b>4:07</b>Cả trăm kênh — biết ngay kênh nào bay màu</button>
+        <button type="button" data-t="345"><b>5:45</b>Đội nhóm — giao kênh không lộ mật khẩu</button>
+        <button type="button" data-t="417"><b>6:57</b>Trợ lý AI — nhắn một câu, kênh tự tạo</button>
+        <button type="button" data-t="480"><b>8:00</b>Doanh nghiệp YouTube — tiết kiệm hàng giờ</button>
+        <button type="button" data-t="526"><b>8:46</b>Giá &amp; dùng thử</button>
       </div>
+      <p style="margin:12px 2px 0;font-size:14.5px;color:var(--muted)">Thích đọc hơn: <a href="assets/rvm-huong-dan-slide-1.5.0.pdf" target="_blank" rel="noopener">Slide hướng dẫn 26 trang (PDF)</a> · <a href="assets/rvm-huong-dan-slide-1.5.0.pptx" download>bản PowerPoint để đào tạo nhân viên</a></p>
     </div>
     <script>
     (function(){var v=document.getElementById('rvmVideo'),c=document.getElementById('vchap');if(!v||!c)return;var bs=[].slice.call(c.querySelectorAll('button'));
@@ -266,11 +269,11 @@ details .ans b{color:var(--ink)}
     <h2>Cài đặt &amp; đăng nhập</h2>
     <p class="lead">Chỉ vài phút là chạy được.</p>
     <ol class="steps">
-      <li><b>Tải phần mềm</b> tại <a href="https://rvmlogin.io.vn/" target="_blank" rel="noopener">rvmlogin.io.vn</a><span class="d">Tải file <b>RVM-Setup-<span data-version>1.1.31</span>.exe</b> (Windows 64-bit).</span></li>
+      <li><b>Tải phần mềm</b> tại <a href="https://rvmlogin.io.vn/" target="_blank" rel="noopener">rvmlogin.io.vn</a><span class="d">Tải file <b>RVM-Setup-<span data-version>1.5.0</span>.exe</b> (Windows 64-bit).</span></li>
       <li><b>Chạy file cài đặt</b><span class="d">Nếu Windows hiện cảnh báo SmartScreen (“nhà phát hành không xác định”): bấm <b>Thông tin thêm → Vẫn chạy</b>. Phần mềm an toàn.</span></li>
       <li><b>Mở app RVM Login</b><span class="d">Sau khi cài, tìm biểu tượng đỏ <b>“RVM Login”</b> trên desktop hoặc gõ “RVM Login” ở ô tìm kiếm Windows.</span></li>
-      <li><b>Đăng nhập bản quyền</b><span class="d">Nhập tài khoản + mật khẩu do bên bán cấp. Mỗi tài khoản gắn với một máy; muốn đổi máy báo bên bán mở khoá.</span></li>
-      <li><b>Mở khoá kho dữ liệu (vault)</b><span class="d">Đặt mật khẩu vault lần đầu để mã hoá dữ liệu. Nhớ kỹ mật khẩu này.</span></li>
+      <li><b>Đăng nhập bản quyền</b><span class="d">Nhập tài khoản + mật khẩu RVM gửi sau khi mua. Một tài khoản dùng được trên đúng số máy đã mua, cả Windows và Mac. Đổi máy: vào <b>Tài khoản &amp; bảo mật → Gỡ máy này khỏi tài khoản</b> ở máy cũ. <b>Chưa mua?</b> Bấm <b>Dùng thử 7 ngày miễn phí</b> ngay trên màn hình đăng nhập.</span></li>
+      <li><b>Làm theo bảng “Bắt đầu với RVM — 3 bước”</b><span class="d">Bảng này tự hiện ở lần mở đầu tiên. Dữ liệu trên máy được mã hoá và tự mở khi bạn đăng nhập bản quyền.</span></li>
     </ol>
     <div class="note good" style="margin-top:14px">🍎 <b>Dùng máy Mac?</b> Có bản riêng cho <b>Mac chip Apple (M1 trở lên)</b> — xem <a href="huong-dan-mac.html">hướng dẫn cài trên Mac (ảnh chụp thật + video)</a>. Mac chip Intel: <a href="huong-dan-mac.html#intel">dùng bản Windows qua Boot Camp</a>.</div>
     <div class="note" style="margin-top:14px">💡 <b>Cập nhật tự động:</b> khi có bản mới, bấm mục <b>Cập nhật</b> ở cột trái → app tự tải và cài. Luôn giữ bản mới nhất để có đủ tính năng &amp; vá lỗi.</div>
@@ -288,24 +291,28 @@ details .ans b{color:var(--ink)}
       <div class="r"><span class="chip c-stop">Dừng</span><div class="t"><b>Đóng profile</b><span>Tắt trình duyệt của kênh đang chạy. Nên bấm Dừng trước khi mở lại để tránh lỗi.</span></div></div>
       <div class="r"><span class="chip c-neutral">Tự kiểm</span><div class="t"><b>Kiểm tra “1 profile = 1 máy riêng”</b><span>Mở trang kiểm tra vân tay có khớp + IP có đúng proxy + không rò WebRTC.</span></div></div>
       <div class="r"><span class="chip c-neutral">Đã KT</span><div class="t"><b>Đánh dấu đã kiểm tra</b><span>Ghi nhận kênh này đã được kiểm tra, để theo dõi chu kỳ nhắc kiểm.</span></div></div>
+      <div class="r"><span class="chip c-neutral">Tiện ích</span><div class="t"><b>Cài tiện ích Chrome cho kênh</b><span>Dán link tiện ích trên Cửa hàng Chrome là cài được. <a href="#tien-ich">Xem từng bước</a>.</span></div></div>
       <div class="r"><span class="chip c-neutral">Sửa</span><div class="t"><b>Sửa thông tin kênh</b><span>Sửa tên, nhóm, proxy… <b>Proxy cũ hiện sẵn</b> để bạn tự theo dõi; xoá hết các ô proxy để gỡ proxy.</span></div></div>
-      <div class="r"><span class="chip c-del">Xoá</span><div class="t"><b>Xoá profile</b><span>Gỡ kênh khỏi danh sách (dữ liệu profile cách ly trên đĩa vẫn giữ lại).</span></div></div>
+      <div class="r"><span class="chip c-del">Xoá</span><div class="t"><b>Xoá profile</b><span>Kênh vào <b>Thùng rác</b>, giữ 30 ngày. Trong thời gian đó khôi phục lại được.</span></div></div>
     </div>
 
     <h3 style="font-size:16px;margin:22px 0 10px;color:var(--muted)">THANH MENU BÊN TRÁI</h3>
     <div class="ref">
       <div class="r"><span class="chip c-nav">📺 Kênh</span><div class="t"><span>Danh sách tất cả profile/kênh của bạn.</span></div></div>
-      <div class="r"><span class="chip c-nav">👥 Thành viên</span><div class="t"><span>Thêm nhân viên, phân quyền, giao kênh cho từng người.</span></div></div>
+      <div class="r"><span class="chip c-nav">🗂️ Kho proxy</span><div class="t"><span>Lưu danh sách proxy đã mua để gắn cho các kênh.</span></div></div>
       <div class="r"><span class="chip c-nav">🌱 Nuôi kênh</span><div class="t"><span>Chọn kênh, giờ chạy, số phút mỗi kênh, ngày trong tuần → <b>Lưu lịch</b>. Đến giờ, RVM mở lần lượt từng kênh vào YouTube rồi tự đóng (không điều khiển chuột). Máy phải đang mở RVM lúc đến giờ. Bấm <b>Chạy ngay</b> để thử.</span></div></div>
       <div class="r"><span class="chip c-nav">🔐 Tài khoản &amp; bảo mật</span><div class="t"><span>Xem gói đang dùng, số máy đã dùng. <b>Gỡ máy này khỏi tài khoản</b> khi đổi máy. Đặt <b>mã PIN</b> (hỏi trước khi xem mật khẩu Gmail, xuất cookie, sao lưu, loại người). Bật / tắt tự gửi báo lỗi, nhận bản thử nghiệm, chỉnh thời gian nghỉ khi khởi động hàng loạt.</span></div></div>
       <div class="r"><span class="chip c-nav">☁️ Đồng bộ nhóm</span><div class="t"><span>Cho nhiều máy dùng chung kênh và phiên đăng nhập, chia theo <b>nhóm</b>. Máy chủ công ty bấm <b>Tạo hệ thống</b> (thành <b>Quản trị</b>), tạo mã mời gửi Leader / Nhân viên; người nhận bấm <b>Tôi có mã mời</b>. Quản trị tạo nhóm và giao cho Leader; Leader giao nhóm cho nhân viên của mình. Thêm kênh vào nhóm: tích chọn kênh → <b>Chuyển nhóm…</b>. Nhân viên chỉ thấy kênh nhóm được giao, chỉ Khởi động / Dừng, không thấy mật khẩu Gmail/2FA. Mỗi kênh chỉ mở trên một máy tại một thời điểm: bấm <b>Dừng</b> ở máy này thì máy khác mới mở được. Tab <b>Hoạt động</b> (Quản trị / Leader): máy online, kênh đang mở (có nút <b>Đóng từ xa</b>), sự cố nhân viên báo, xuất báo cáo giờ làm; bật <b>xem trên điện thoại</b>. Tab <b>Thành viên</b>: đặt <b>giờ làm việc</b> cho nhân viên, xem / gỡ từng máy của mỗi người.</span></div></div>
       <div class="r"><span class="chip c-nav">🔌 Local API &amp; AI</span><div class="t"><span>Bật để tool tự động (Python, Node, n8n…) điều khiển RVM qua địa chỉ <code>http://127.0.0.1:19995/api/v1</code>. Mỗi lệnh phải kèm token. Danh sách lệnh nằm ngay trong cửa sổ này. Từ bản 1.4.2 có thêm nút <b>Kết nối Claude Desktop / Cursor</b> để <a href="#mcp">ra lệnh cho RVM bằng AI</a>.</span></div></div>
+      <div class="r"><span class="chip c-nav">🖱️ Đồng bộ thao tác</span><div class="t"><span>Mở 2–20 kênh cùng lúc: làm trên cửa sổ chính ★, các cửa sổ khác làm theo.</span></div></div>
+      <div class="r"><span class="chip c-nav">🗑️ Thùng rác</span><div class="t"><span>Kênh đã xoá được giữ 30 ngày, chọn rồi bấm <b>Khôi phục</b>.</span></div></div>
       <div class="r"><span class="chip c-nav">🛒 Mua proxy</span><div class="t"><span>Mở trang mua proxy để lấy IP cho kênh.</span></div></div>
-      <div class="r"><span class="chip c-nav">💳 Gia hạn gói</span><div class="t"><span>Mở trang thanh toán để gia hạn khi gói sắp hết hạn.</span></div></div>
+      <div class="r"><span class="chip c-nav">💳 Mua / gia hạn</span><div class="t"><span>Chọn gói và số máy, lấy mã QR thanh toán. Tiền về là tự kích hoạt trong khoảng 1 phút.</span></div></div>
       <div class="r"><span class="chip c-nav">⤓ Sao lưu</span><div class="t"><span>Xuất bản sao dữ liệu (có mật khẩu) để phục hồi ở máy khác.</span></div></div>
       <div class="r"><span class="chip c-nav">⤒ Khôi phục</span><div class="t"><span>Nạp lại dữ liệu từ file sao lưu.</span></div></div>
       <div class="r"><span class="chip c-nav">📝 Nhật ký</span><div class="t"><span>Xem lịch sử thao tác (ai làm gì, lúc nào).</span></div></div>
       <div class="r"><span class="chip c-nav">⬆️ Cập nhật</span><div class="t"><span>Kiểm tra và cài bản mới của phần mềm.</span></div></div>
+      <div class="r"><span class="chip c-nav">❔ Trợ giúp</span><div class="t"><span>Gõ lỗi bạn gặp, Trợ lý RVM trả lời ngay trong app.</span></div></div>
     </div>
   </section>
 
@@ -313,12 +320,12 @@ details .ans b{color:var(--ink)}
     <div class="eyebrow">Mẹo hay</div>
     <h2>Thêm proxy — dán là tự tách</h2>
     <p class="lead">Mua proxy xong, bạn <b>không phải nhập tay từng ô</b>. Dán cả chuỗi vào ô <b>host</b>, phần mềm tự tách vào host / port / user / pass.</p>
-    <div class="code"><span class="k">79.127.208.74</span>:<span class="k">50100</span>@<span class="u">iejqtQO8_1</span>@<span class="u">SWoeH15KtY</span></div>
+    <div class="code"><span class="k">203.0.113.10</span>:<span class="k">8000</span>@<span class="u">user01</span>@<span class="u">matkhau01</span></div>
     <div class="split">
-      <div><small>Host</small><b>79.127.208.74</b></div>
-      <div><small>Port</small><b>50100</b></div>
-      <div><small>User</small><b>iejqtQO8_1</b></div>
-      <div><small>Pass</small><b>SWoeH15KtY</b></div>
+      <div><small>Host</small><b>203.0.113.10</b></div>
+      <div><small>Port</small><b>8000</b></div>
+      <div><small>User</small><b>user01</b></div>
+      <div><small>Pass</small><b>matkhau01</b></div>
     </div>
     <p style="color:var(--muted);font-size:14.5px;margin-top:16px">Hỗ trợ nhiều định dạng phổ biến:</p>
     <ul class="check">
@@ -460,7 +467,7 @@ details .ans b{color:var(--ink)}
   <section class="block" id="gia">
     <div class="eyebrow">Chi phí</div>
     <h2>Bảng giá</h2>
-    <p class="lead">Giá tính cho 1 máy (thiết bị) — chạy được nhiều profile. Mua từ 3 máy giảm 10%, từ 10 máy giảm 20%. Khuyến mãi tặng thêm tháng áp dụng cho đơn đặt đến hết 31/12/2026.</p>
+    <p class="lead">Giá tính cho 1 máy (thiết bị) — chạy được nhiều profile. Mua từ 3 máy giảm 10%, từ 10 máy giảm 20%. Khuyến mãi tặng thêm tháng áp dụng cho đơn đặt đến hết 28/02/2027.</p>
     <div class="prices">
       <div class="plan"><div class="n">1 THÁNG</div><div class="p">180K</div><div class="n" style="margin-top:4px">🎁 tặng thêm 1 tháng → dùng 2 tháng</div></div>
       <div class="plan"><div class="n">3 THÁNG</div><div class="p">360K</div><div class="n" style="margin-top:4px">120.000đ/tháng</div></div>
@@ -485,7 +492,7 @@ details .ans b{color:var(--ink)}
     <details><summary>Bật đồng bộ nhóm thì hỏi “Chưa có nhóm nào dùng mật khẩu này”</summary><div class="ans">Nếu đây là <b>máy đầu tiên</b> của nhóm thì bấm OK để tạo nhóm. Nếu nhóm đã có sẵn, nhiều khả năng bạn <b>gõ sai mật khẩu nhóm</b>: bấm Huỷ rồi nhập lại. Mật khẩu nhóm không khôi phục được, hãy ghi lại cẩn thận.</div></details>
     <details><summary>Kênh đăng nhập từ bản cũ, sang máy khác vẫn bắt đăng nhập lại</summary><div class="ans">Từ <b>v1.1.34</b>, phiên Google không còn bị khoá vào phần cứng từng máy. Kênh đã đăng nhập từ bản cũ có thể còn phiên khoá theo máy cũ. Hãy đăng nhập lại kênh đó <b>một lần</b> trên bản mới, sau đó phiên sẽ đi theo kênh sang mọi máy trong nhóm.</div></details>
     <details><summary>Một số trang báo “Ôi, hỏng!” (Crashpad_NotConnectedToHandler)</summary><div class="ans">Lỗi của engine bản cũ khi trang đọc hình vẽ canvas (whoer, vnexpress…). Đã sửa từ <b>v1.1.33</b> — hãy <b>Cập nhật</b> lên bản mới nhất rồi mở lại kênh.</div></details>
-    <details><summary>Tự kiểm báo “proxy down” dù proxy còn sống</summary><div class="ans">Đã được sửa từ <b>v1.1.6</b>. Hãy <b>Cập nhật</b> lên bản mới nhất rồi Tự kiểm lại. Nếu sau khi cập nhật, mục IP vẫn báo “không lấy được (proxy chết?)” thì khi đó mới là proxy thật sự chết — thay proxy sống khác.</div></details>
+    <details><summary>Báo “proxy đã chết” hoặc “Mạng của máy đang mất”</summary><div class="ans">Từ bản <b>1.5.0</b>, RVM Login tách riêng hai trường hợp. Báo <b>“Mạng của máy đang mất”</b>: proxy chưa chắc hỏng, đừng đổi proxy — kiểm tra wifi / cáp mạng rồi mở lại kênh. Báo <b>“proxy đã chết”</b>: vào <b>Sửa → Proxy → Kiểm tra proxy</b>; vẫn chết thì báo nơi bán hoặc thay proxy khác. Đổi proxy có hiệu lực ngay, không cần tắt app.</div></details>
     <details><summary>Windows cảnh báo “nhà phát hành không xác định” khi cài</summary><div class="ans">Đây là cảnh báo mặc định của Windows với phần mềm chưa mua chứng chỉ ký số. Bấm <b>Thông tin thêm → Vẫn chạy</b>. Phần mềm an toàn.</div></details>
     <details><summary>Proxy báo “sống” lúc kiểm nhưng rớt khi chạy</summary><div class="ans">Proxy rẻ hay chập chờn. Kill-switch sẽ chặn để bảo vệ IP thật của bạn (đúng chức năng). Hãy thay proxy ổn định hơn, hoặc để kênh chạy <b>DIRECT</b> (không proxy) nếu chưa cần ẩn IP.</div></details>
   </section>
@@ -500,7 +507,7 @@ details .ans b{color:var(--ink)}
       <a href="https://zalo.me/0918637699" target="_blank" rel="noopener">💬 Zalo 0918 637 699</a>
       <a href="https://rvmlogin.io.vn/" target="_blank" rel="noopener">🌐 rvmlogin.io.vn</a>
     </div>
-    <small>RVM Login v<span data-version>1.1.31</span> · Hướng dẫn sử dụng · Phần mềm quản lý nhiều kênh YouTube cho Windows và Mac chip Apple</small>
+    <small>RVM Login v<span data-version>1.5.0</span> · Hướng dẫn sử dụng · Phần mềm quản lý nhiều kênh YouTube cho Windows và Mac chip Apple</small>
   </div>
 </footer>
 

@@ -66,7 +66,7 @@
       <div class="ctas">
         <a class="btn btn-p" href="#bang-gia">Mua bản quyền — từ <span data-minprice>180.000đ</span></a>
         <a class="btn btn-g" data-download href="#"><span>⬇ Tải cho Windows v<span data-version></span></span></a>
-        <a class="btn btn-g" href="#video"><span>▶ Video hướng dẫn Windows (8 phút)</span></a>
+        <a class="btn btn-g" href="#video"><span>▶ Video hướng dẫn Windows (9,5 phút)</span></a>
         <a class="btn btn-g" data-mac-only data-mac-arm href="#mac" style="display:none"><span>🍎 Tải cho Mac v<span data-mac-version></span> (chip Apple)</span></a>
         <a class="btn btn-g" data-mac-only href="huong-dan-mac.html#video" style="display:none"><span>▶ Video hướng dẫn cài trên Mac</span></a>
       </div>
@@ -112,21 +112,22 @@
 <section class="sec" id="video">
   <div class="wrap">
     <div class="center">
-      <span class="eyebrow">🎬 Video hướng dẫn · 8 phút</span>
+      <span class="eyebrow">🎬 Video hướng dẫn bản 1.5.0 · 9,5 phút</span>
       <h2 class="title">Xem RVM làm việc — <span class="grad">từ cài đặt đến cả đội cùng dùng</span></h2>
-      <p class="lead">Tạo kênh, gắn proxy, quản lý cả trăm kênh, giao kênh cho nhân viên mà không lộ mật khẩu Gmail — làm thật trên phần mềm.</p>
+      <p class="lead">Tạo kênh, gắn proxy, quản lý cả trăm kênh, giao kênh cho nhân viên mà không lộ mật khẩu Gmail — ra lệnh cho trợ lý AI tạo kênh giúp. Làm thật trên phần mềm.</p>
     </div>
-    <div class="vbox"><video id="rvmVideo" controls preload="metadata" playsinline poster="assets/rvm-video-poster.jpg"><source src="assets/rvm-huong-dan.mp4" type="video/mp4">Trình duyệt của bạn không phát được video.</video></div>
+    <div class="vbox"><video id="rvmVideo" controls preload="metadata" playsinline poster="assets/rvm-video-poster.jpg?v=150"><source src="assets/rvm-huong-dan.mp4?v=150" type="video/mp4">Trình duyệt của bạn không phát được video.</video></div>
     <div class="vchap" id="vchap">
       <button type="button" data-t="0"><b>0:00</b>Vì sao kênh die chùm</button>
-      <button type="button" data-t="54"><b>0:54</b>Cài đặt trong 2 phút</button>
-      <button type="button" data-t="87"><b>1:27</b>Làm kênh một mình — mỗi kênh một máy riêng</button>
-      <button type="button" data-t="223"><b>3:43</b>Cả trăm kênh — biết ngay kênh nào bay màu</button>
-      <button type="button" data-t="309"><b>5:09</b>Đội nhóm — giao kênh không lộ mật khẩu</button>
-      <button type="button" data-t="381"><b>6:21</b>Doanh nghiệp YouTube — tiết kiệm hàng giờ</button>
-      <button type="button" data-t="427"><b>7:07</b>Giá &amp; dùng thử</button>
+      <button type="button" data-t="55"><b>0:55</b>Cài đặt trong 2 phút</button>
+      <button type="button" data-t="103"><b>1:43</b>Làm kênh một mình — mỗi kênh một máy riêng</button>
+      <button type="button" data-t="247"><b>4:07</b>Cả trăm kênh — biết ngay kênh nào bay màu</button>
+      <button type="button" data-t="345"><b>5:45</b>Đội nhóm — giao kênh không lộ mật khẩu</button>
+      <button type="button" data-t="417"><b>6:57</b>Trợ lý AI — nhắn một câu, kênh tự tạo</button>
+      <button type="button" data-t="480"><b>8:00</b>Doanh nghiệp YouTube — tiết kiệm hàng giờ</button>
+      <button type="button" data-t="526"><b>8:46</b>Giá &amp; dùng thử</button>
     </div>
-    <p class="vnote">Bấm vào từng mục để nhảy tới đúng đoạn cần xem.</p>
+    <p class="vnote">Bấm vào từng mục để nhảy tới đúng đoạn cần xem. Thích đọc hơn: <a href="assets/rvm-huong-dan-slide-1.5.0.pdf" target="_blank" rel="noopener">Slide hướng dẫn 26 trang (PDF)</a>.</p>
   </div>
 </section>
 <script>
@@ -503,7 +504,7 @@ v.addEventListener('timeupdate',function(){var t=v.currentTime,cur=null;bs.forEa
   };
   // Khuyến mãi tặng thời hạn còn hiệu lực (theo ngày máy khách; máy chủ tính lại theo giờ đặt đơn).
   const promoOf = (id) => { const p = (C.promos || {})[id]; if (!p || !p.bonus) return null; const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(p.until || ''); return m && Date.now() <= new Date(+m[1], +m[2] - 1, +m[3], 23, 59, 59).getTime() ? p : null; };
-  const untilTxt = (p) => p.until.split('-').reverse().slice(0, 2).join('/');
+  const untilTxt = (p) => p.until.split('-').reverse().join('/');
   const totalMonths = (p) => p.months + ((promoOf(p.id) || {}).bonus || 0);
   const perMonth = (p) => Math.round(p.price / totalMonths(p) / 1000) * 1000;
   const save = (p) => Math.round((1 - p.price / (base.price / base.months * totalMonths(p))) * 100);
